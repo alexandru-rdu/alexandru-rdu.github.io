@@ -222,3 +222,9 @@ body:has(#p-blog.on,.wp.on){background:#fff}
 .lang b,.lang i{font-style:normal;font-weight:700;padding:8px 9px;border:1px solid var(--ocean)}.lang b{background:var(--ocean);color:#fff}.lang i{font-weight:400}.lang :last-child{border-left:0}.lang:hover i{background:var(--beige,#c4bcb0)}
 .tl body{visibility:hidden}
 @media(max-width:760px){header{column-gap:10px}header .logo{font-size:20px}header>span{font-size:15px}.lang{order:1;margin-left:auto}.lang b,.lang i{padding:7px 6px}header nav{order:2;width:100%;margin-left:0}}
+/* document with a choice between English and Dutch */
+.dl{display:inline-flex;align-items:stretch;min-height:44px;border:1px solid var(--ocean);font-size:14px;line-height:1.2;vertical-align:top}.dl:not(.pill){margin:16px 10px 0 0}
+.dl b{display:flex;align-items:center;padding:0 16px;background:var(--ocean);color:var(--cream);font-weight:400}
+.dl a{display:flex;align-items:center;justify-content:center;min-width:46px;padding:0 12px;background:#fff;color:var(--ocean);font-weight:700;text-decoration:none;white-space:nowrap}.dl a+a{border-left:1px solid var(--ocean)}
+.dl a:hover{background:var(--ocean);color:var(--cream)}
+.dl.pill{align-self:flex-start;border-color:var(--cream)}.dl.pill b{background:var(--cream);color:var(--ocean);font-weight:800}.dl.pill a{background:none;color:var(--cream)}.dl.pill a+a{border-color:var(--cream)}.dl.pill a:hover{background:var(--cream);color:var(--ocean)}

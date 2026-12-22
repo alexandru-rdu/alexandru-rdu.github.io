@@ -559,10 +559,6 @@ window.NL={
 "© 2026 by Alexandru Radu.": "© 2026 door Alexandru Radu.",
 "Call0478164621": "<b>Bel</b>0478164621",
 "Follow": "Volg",
-"Read the report (p. 5)": "Lees het rapport (p. 8)",
-"Focus group script (p. 6–9)": "Draaiboek focusgroep (p. 9–12)",
-"Read the report (p. 12–22)": "Lees het rapport (p. 15–25)",
-"Read the report (p. 23–25)": "Lees het rapport (p. 27–29)",
 "Main": "Hoofdmenu",
 "Portrait of Alexandru Radu": "Portret van Alexandru Radu",
 "Resume sections": "Onderdelen van het cv",
@@ -593,5 +589,9 @@ window.NL={
 "Stories": "Verhalen",
 "Illustration of a chef holding a kendama": "Illustratie van een kok met een kendama",
 "NOTE": "Je mailapp zou nu moeten openen met dit bericht. Druk daar op verzenden. Gaat er niets open? Schrijf naar alexandruradu043@gmail.com.",
-"SUBJECT": "Bericht via je portfolio van"
+"SUBJECT": "Bericht via je portfolio van",
+"Read the report": "Lees het rapport",
+"Focus group script": "Draaiboek focusgroep",
+"English version (PDF)": "Engelse versie (PDF)",
+"Dutch version (PDF)": "Nederlandse versie (PDF)"
 };
