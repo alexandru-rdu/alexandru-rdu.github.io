@@ -140,3 +140,6 @@ body:has(#p-resume.on){height:100vh;height:100dvh;min-height:420px}body:has(#p-r
 /* industry: three next to each other */
 @media(min-width:1001px){.igrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 30px;max-width:1240px;width:auto;margin-inline:auto;padding-inline:max(3.6vw,16px)}.igrid article{width:auto;max-width:none;display:flex;flex-direction:column}.igrid .gap{display:none}.igrid .more{margin-top:auto;align-self:flex-start;padding-top:14px}}
 .igrid img[alt="Sanorice"]{object-fit:contain}
+.igrid article{font-size:17px;font-weight:400;line-height:1.5}.igrid article p{text-wrap:pretty}.igrid .soon{font-size:17px}.igrid .soon h2{font:700 21px/1.4 var(--h);border:0;padding:0;margin:0}
+.ihead>div{font-weight:400;font-size:17px;line-height:1.6}
+@media(min-width:1001px){.igrid img{height:260px}.igrid h2{margin-bottom:20px}}
