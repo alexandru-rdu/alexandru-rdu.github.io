@@ -137,3 +137,6 @@ body:has(#p-resume.on){height:100vh;height:100dvh;min-height:420px}body:has(#p-r
 .soon span{width:44px;height:44px;margin-bottom:18px;background:linear-gradient(var(--ocean),var(--ocean)) center/100% 4px no-repeat,linear-gradient(var(--ocean),var(--ocean)) center/4px 100% no-repeat}.soon h2{font-size:21px}
 @media(max-width:1000px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.grid{grid-template-columns:minmax(0,1fr);gap:22px}}
+/* industry: three next to each other */
+@media(min-width:1001px){.igrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 30px;max-width:1240px;width:auto;margin-inline:auto;padding-inline:max(3.6vw,16px)}.igrid article{width:auto;max-width:none;display:flex;flex-direction:column}.igrid .gap{display:none}.igrid .more{margin-top:auto;align-self:flex-start;padding-top:14px}}
+.igrid img[alt="Sanorice"]{object-fit:contain}
