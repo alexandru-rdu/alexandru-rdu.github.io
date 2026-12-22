@@ -217,3 +217,8 @@ body:has(#p-blog.on,.wp.on){background:#fff}
 .panel,.ra{background:var(--ocean)}.ra,.tabs button{color:var(--cream)}.tabs [aria-current]::before{background:var(--cream)}
 .ra .btn{background:var(--cream);color:var(--ocean);border-color:var(--cream)}.ra .btn:hover{background:var(--card);border-color:var(--card)}.ra :focus-visible,.ph1 :focus-visible,.pw :focus-visible{outline-color:var(--cream)}
 @media(min-width:761px){.rs{background:linear-gradient(90deg,var(--ocean) 40%,transparent 40%)}}
+/* language switch */
+.lang{display:flex;align-items:center;min-height:44px;padding:0;background:none;border:0;color:inherit;font:400 14px/1 inherit;font-family:inherit;cursor:pointer}
+.lang b,.lang i{font-style:normal;font-weight:700;padding:8px 9px;border:1px solid var(--ocean)}.lang b{background:var(--ocean);color:#fff}.lang i{font-weight:400}.lang :last-child{border-left:0}.lang:hover i{background:var(--beige,#c4bcb0)}
+.tl body{visibility:hidden}
+@media(max-width:760px){header{column-gap:10px}header .logo{font-size:20px}header>span{font-size:15px}.lang{order:1;margin-left:auto}.lang b,.lang i{padding:7px 6px}header nav{order:2;width:100%;margin-left:0}}
