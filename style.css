@@ -86,7 +86,7 @@ header{padding-block:16px 6px;gap:4px 20px}.logo br{display:none}.logo{font-size
 .pl{display:block;background:#16191c}.pl img{width:100%}
 /* about: one screen on computers */
 @media(min-width:761px){
-footer{padding-block:6px}footer p br{display:none}footer div{display:flex;align-items:center;gap:10px}footer b{margin:0}footer .soc{margin:0}
+footer{padding-block:clamp(14px,2.6vh,22px);font-size:16px}footer p br{display:none}footer div{display:flex;align-items:center;gap:10px}footer b{margin:0}footer .soc{margin:0}
 body:has(#p-about.on){display:flex;flex-direction:column;min-height:100vh;min-height:100dvh}
 body:has(#p-about.on) main{flex:1;display:flex}#p-about.on{flex:1;display:flex}
 body:has(#p-about.on) header{padding-block:clamp(10px,2.6vh,26px) clamp(8px,1.8vh,16px)}
