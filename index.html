@@ -4,7 +4,7 @@
 <meta name="description" content="Portfolio of Alexandru Radu, student Idea &amp; Innovation Management: projects, resume, industry visits and blog.">
 <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;700;800&family=Poppins:wght@600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=35">
+<link rel="stylesheet" href="style.css?v=36">
 <script>{let l=new URLSearchParams(location.search).get("lang");try{l?localStorage.lang=l:l=localStorage.lang}catch{}if(l=="nl"){const d=document.documentElement;d.classList.add("tl");setTimeout(()=>d.classList.remove("tl"),3000)}window.LANG0=l}</script></head><body>
 <header><a class="logo" href="#about">Alexandru <br>Radu</a><span>/&nbsp; Student</span><nav aria-label="Main"><a href="#about">ABOUT ME</a><a href="#resume">RESUME</a><a href="#projects">PROJECTS</a><a href="#internship">INTERNSHIPS</a><a href="#industry">MEET THE INDUSTRY</a><a href="#blog">BLOG</a><a href="#contact">CONTACT</a></nav><button class="lang" type="button" lang="nl" aria-label="Bekijk deze site in het Nederlands"><b>EN</b><i>NL</i></button></header>
 <main>
@@ -28,7 +28,7 @@
 </div></div>
 </section>
 <section id="p-internship" class="in5" data-page>
-<div class="n-he n-me"><div><h1>Internships</h1><p>Where I test what I learn at school: real clients, real deadlines, real feedback.</p></div><img loading="lazy" src="img/internships-hero.webp" alt="Working at my desk"></div>
+<div class="n-he n-me"><div><h1>Internships</h1><p>Where I test what I learn at school: real clients, real deadlines, real feedback.</p></div><img loading="lazy" src="img/internships-hero.webp?v=2" alt="Two people sketching ideas at a table"></div>
 <!-- New internship: copy the first <li>, put it before "nxt" and raise the numbers. Every internship has its own page, like "p-atelier64". -->
 <ul class="n-li"><li><a href="#atelier64"><img loading="lazy" src="img/stage-photo-facade.webp" alt="The building of Atelier 64"><b class="n-no">1</b><div><h2>Atelier 64</h2><p>Communication agency. Six weeks, and one small assignment that grew into a full platform.</p><p class="n-wh"><span>Zottegem</span><span>12 November – 18 December 2026</span></p><span class="btn"><span>View this internship</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2"/></svg></span></div></a></li><li class="nxt"><i aria-hidden="true"></i><b class="n-no">2</b><div><h2>Next internship</h2><p>My next internship will get its own page here.</p><p class="n-wh"><span>Coming soon</span></p></div></li></ul>
 </section>
@@ -55,11 +55,11 @@
 <div class="soon"><span aria-hidden="true"></span><h2>New visit</h2><p>Coming soon</p></div>
 </div></div>
 </section>
-<section id="p-blog" data-page><div class="hero"><div class="hp ph"><img loading="lazy" src="img/stage-photo-team.webp" alt=""></div>
+<section id="p-blog" data-page><div class="hero"><div class="hp ph"><img src="img/blog-hero.webp" alt="A group on a company visit, seen from behind"></div>
 <div class="hp tx"><div><h1>Stories from outside the classroom</h1><p>Company visits, networking events and what they taught me.</p></div><div class="hl"><small><b>Latest</b><span>Dec 2026 · 4 min read</span></small><h2>POV: my first internship ever. From my bed to “see you tomorrow”.</h2><a class="btn" href="#stage-story">Read story</a></div></div></div>
-<!-- New story: copy one <li> and paste it at the top. The hero of this page takes over the photo, title and link of the first story. data-hero is optional: a wider photo for the hero. -->
+<!-- New story: copy one <li> and paste it at the top. The hero of this page takes over the title, date and link of the first story; its photo stays the same. -->
 <div class="b-all"><h2>All my stories</h2><ul>
-<li data-hero="img/stage-photo-team.webp"><a href="#stage-story"><img loading="lazy" src="img/stage-story-leaving.webp" alt=""><div><small>Dec 2026 · 4 min read</small><h3>POV: my first internship ever. From my bed to “see you tomorrow”.</h3><p>Atelier 64</p></div></a></li>
+<li><a href="#stage-story"><img loading="lazy" src="img/stage-story-leaving.webp" alt=""><div><small>Dec 2026 · 4 min read</small><h3>POV: my first internship ever. From my bed to “see you tomorrow”.</h3><p>Atelier 64</p></div></a></li>
 <li><a href="#sanorice"><img loading="lazy" src="img/sanorice-photo-1.webp" alt=""><div><small>May 7 · 4 min read</small><h3>I thought I knew Sanorice. Until I spent a day behind the scenes.</h3><p>Sanorice</p></div></a></li>
 <li><a href="#salesflare"><img loading="lazy" src="img/salesflare-photo-1.webp" alt=""><div><small>May 7 · 4 min read</small><h3>I thought I knew what a company looks like. Until I sat down at Salesflare.</h3><p>Salesflare</p></div></a></li>
 <li><a href="#conxion"><img loading="lazy" src="img/industry-photo-2.webp" alt=""><div><small>May 1 · 3 min read</small><h3>Technology that starts with the problem, not with the solution</h3><p>ConXioN</p></div></a></li>
@@ -311,14 +311,14 @@ addEventListener('hashchange',()=>{document.querySelectorAll('video').forEach(v=
 document.querySelectorAll('[data-slide]').forEach(b=>b.onclick=()=>{const t=document.getElementById(b.dataset.for);t.scrollBy({left:(t.children[1].offsetLeft-t.children[0].offsetLeft)*b.dataset.slide,behavior:smooth()})});
 document.querySelectorAll('[data-open]').forEach(b=>b.onclick=()=>document.getElementById(b.dataset.open).showModal());
 document.querySelectorAll('.r3 dialog').forEach(x=>x.onclick=e=>{if(e.target==x||e.target.closest('[data-close]'))x.close()});
-{const f=document.querySelector('.b-all li'),t=document.querySelector('#p-blog .hero'),q=(e,s)=>e.querySelector(s);q(t,'.ph img').src=f.dataset.hero||q(f,'img').getAttribute('src');q(t,'h2').innerHTML=q(f,'h3').innerHTML;q(t,'small span').innerHTML=q(f,'small').innerHTML;q(t,'.btn').href=q(f,'a').getAttribute('href')}
+{const f=document.querySelector('.b-all li'),t=document.querySelector('#p-blog .hero'),q=(e,s)=>e.querySelector(s);q(t,'h2').innerHTML=q(f,'h3').innerHTML;q(t,'small span').innerHTML=q(f,'small').innerHTML;q(t,'.btn').href=q(f,'a').getAttribute('href')}
 const B=document.querySelector('.lang'),H=document.documentElement,key=t=>t.replace(/\s+/g,' ').trim(),skip=/^(SCRIPT|STYLE)$/;let nl=false,U;
 const find=()=>{U=[];const walk=e=>{if(skip.test(e.tagName)||e==B)return;if([...e.childNodes].some(c=>c.nodeType==3&&c.data.trim())){const v=NL[key(e.textContent)];if(v){const f=e.querySelector('input,textarea')?e.firstChild:0;U.push(f?[()=>f.data=v,(o=>()=>f.data=o)(f.data)]:[()=>e.innerHTML=v,(o=>()=>e.innerHTML=o)(e.innerHTML)])}}else for(const c of e.children)walk(c)};walk(document.body);
 const at=(e,a,v)=>U.push([()=>e.setAttribute(a,v),(o=>()=>e.setAttribute(a,o))(e.getAttribute(a))]);
 document.querySelectorAll('[data-nl]').forEach(e=>at(e,e.tagName=='IMG'?'src':'href',e.dataset.nl));
 document.querySelectorAll('[alt],[aria-label],.dl a[title]').forEach(e=>{if(e!=B)for(const a of['alt','aria-label','title']){const v=NL[e.getAttribute(a)];if(v)at(e,a,v)}})};
 const show=to=>{if(!U)find();nl=to;U.forEach(u=>u[to?0:1]());H.lang=to?'nl':'en';B.lang=to?'en':'nl';B.setAttribute('aria-label',to?'View this site in English':'Bekijk deze site in het Nederlands');B.innerHTML=to?'<i>EN</i><b>NL</b>':'<b>EN</b><i>NL</i>';document.getElementById('note').textContent='';H.classList.remove('tl');dispatchEvent(new Event('resize'))};
-const lang=to=>{try{localStorage.lang=to?'nl':'en'}catch{}if(window.NL||!to)return show(to);const s=document.createElement('script');s.src='nl/nl.js?v=14';s.onload=()=>show(true);s.onerror=()=>H.classList.remove('tl');document.head.append(s)};
+const lang=to=>{try{localStorage.lang=to?'nl':'en'}catch{}if(window.NL||!to)return show(to);const s=document.createElement('script');s.src='nl/nl.js?v=15';s.onload=()=>show(true);s.onerror=()=>H.classList.remove('tl');document.head.append(s)};
 B.onclick=()=>lang(!nl);if(window.LANG0=='nl')lang(true);
 document.getElementById('form').onsubmit=e=>{e.preventDefault();const v=i=>document.getElementById(i).value.trim();location.href='mailto:alexandruradu043@gmail.com?subject='+encodeURIComponent((nl?NL.SUBJECT:'Portfolio message from')+' '+v('first')+' '+v('last'))+'&body='+encodeURIComponent(v('message')+'\n\n'+v('first')+' '+v('last')+'\n'+v('email'));document.getElementById('note').textContent=nl?NL.NOTE:'Your email app should open with this message. Press send there. Nothing opened? Write to alexandruradu043@gmail.com.'};
 }</script></body></html>

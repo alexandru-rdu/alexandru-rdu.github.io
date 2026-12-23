@@ -864,7 +864,7 @@ body:has(#p-blog.on,.wp.on){background:#fff}
 @media(min-width:761px){.n-he>img{width:56%}html:not([lang=nl]) .n-he h1{font-size:clamp(50px,6.2vw,104px)}}
 
 /* internships: short overview, every internship its own page */
-.in5{background:var(--cream)}.n-he{clip-path:polygon(0 0,100% 0,100% calc(100% - var(--s)),0 100%)}.n-he.n-me>img{object-position:50% 22%}#p-atelier64 .n-he{clip-path:none}
+.in5{background:var(--cream)}.n-he{clip-path:polygon(0 0,100% 0,100% calc(100% - var(--s)),0 100%)}.n-he.n-me>img{object-position:62% 30%}#p-atelier64 .n-he{clip-path:none}
 .in5 .n-tag{font:700 clamp(20px,2vw,28px)/1.2 var(--h);margin:0 0 16px;letter-spacing:-.01em}.n-he .n-wh span{border-color:var(--cream)}
 @media(min-width:761px){#p-atelier64 .n-he h1{font-size:clamp(50px,6.2vw,104px)}}
 #p-atelier64 .n-at h2{font-size:clamp(32px,4vw,60px);max-width:12em}.n-go{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.in5 .n-go .btn{margin:0}
@@ -876,3 +876,4 @@ body:has(#p-blog.on,.wp.on){background:#fff}
 @media(max-width:760px){.n-he{clip-path:none}.n-li{grid-template-columns:minmax(0,1fr);margin-top:-50px;gap:26px;padding-bottom:60px}.n-li li:nth-child(even){margin-top:0}.n-li .nxt i{height:120px}#p-atelier64 .n-he .n-wh{margin-bottom:0}}
 .n-od>a img{aspect-ratio:1.6}
 #p-blog .tlw h2{max-width:12em}
+#p-blog .hero .ph img{object-position:32% 30%}
