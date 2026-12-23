@@ -938,6 +938,7 @@ window.NL={
 "Download: Wireframes of the client dashboard": "Downloaden: Wireframes van het klantendashboard",
 "Open: Features per page": "Openen: Functies per pagina",
 "Download: Features per page": "Downloaden: Functies per pagina",
+"Playing cards with the team during a break": "Kaarten met het team tijdens de pauze",
 "Alexandru Radu · Idea & Innovation Management, Howest Kortrijk · 12 November – 18 December 2026": "Alexandru Radu · Idea &amp; Innovation Management, Howest Kortrijk · <span class=nw>12 november</span> – <span class=nw>18 december 2026</span>",
 "Start reading": "Begin te lezen",
 "Read this part": "Lees dit deel",
