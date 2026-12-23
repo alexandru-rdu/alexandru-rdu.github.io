@@ -1154,11 +1154,15 @@ window.NL={
 "Older storySanorice": "<small>Ouder verhaal</small>Sanorice",
 "Newer storyAtelier 64": "<small>Nieuwer verhaal</small>Atelier 64",
 "The building of Atelier 64": "Het gebouw van Atelier 64",
-"hours in six weeks": "uren in zes weken",
 "12 November – 18 December 2026": "12 november – 18 december 2026",
+"hours in six weeks": "uren in zes weken",
+"Internship 1": "Stage 1",
+"Internship 1 · Atelier 64": "Stage 1 · Atelier 64",
 "Open the report": "Open het rapport",
 "Explore the platform": "Bekijk het platform",
 "Read the story": "Lees het verhaal",
+"Internship 2": "Stage 2",
+"My next internship will get its own place here.": "Mijn volgende stage krijgt hier een eigen plek.",
 "Six weeks as an intern in Zottegem. One day at the agency, from my bed to “see you tomorrow”.": "Zes weken stage in Zottegem. Eén dag bij het bureau, van mijn bed tot “tot morgen”.",
 "Read more about my internship at Atelier 64": "Lees meer over mijn stage bij Atelier 64"
 };
