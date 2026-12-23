@@ -675,3 +675,4 @@ body:has(#p-blog.on,.wp.on){background:#fff}
 @media(max-width:760px){.s-eye{min-height:0}.s-eye>img{grid-area:auto;order:-1;height:300px}.s-eye>div{grid-area:auto;padding:30px 20px 34px}.s-os figcaption{grid-template-columns:minmax(0,1fr)}.s-os p{font-size:17px}}
 @media(max-width:480px){.s-doc>div{grid-template-columns:minmax(0,1fr)}}
 .pc .s-th{object-position:0 0}
+#p-stage-story time{display:inline-block;background:var(--ocean);color:var(--cream);font:700 17px/1 var(--h);padding:10px 14px;margin-bottom:16px}#p-stage-story .wr h2+img{margin-top:24px}
