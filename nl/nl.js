@@ -1153,7 +1153,7 @@ window.NL={
 "Newer storyAtelier 64": "<small>Nieuwer verhaal</small>Atelier 64",
 "12 November – 18 December 2026": "12 november – 18 december 2026",
 "The building of Atelier 64": "Het gebouw van Atelier 64",
-"Working at my desk": "Aan het werk aan mijn bureau",
+"Two people sketching ideas at a table": "Twee mensen schetsen ideeën aan een tafel",
 "View this internship": "Bekijk deze stage",
 "My next internship will get its own page here.": "Mijn volgende stage krijgt hier een eigen pagina.",
 "Internship 1": "Stage 1",
@@ -1163,6 +1163,7 @@ window.NL={
 "Explore the platform": "Bekijk het platform",
 "Read the story": "Lees het verhaal",
 "Latest": "Nieuwste",
+"A group on a company visit, seen from behind": "Een groep op bedrijfsbezoek, van achteren gezien",
 "Six weeks as an intern in Zottegem. One day at the agency, from my bed to “see you tomorrow”.": "Zes weken stage in Zottegem. Eén dag bij het bureau, van mijn bed tot “tot morgen”.",
 "Read more about my internship at Atelier 64": "Lees meer over mijn stage bij Atelier 64"
 };
