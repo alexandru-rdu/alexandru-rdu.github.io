@@ -4,7 +4,7 @@
 <meta name="description" content="Portfolio of Alexandru Radu, student Idea &amp; Innovation Management: projects, resume, industry visits and blog.">
 <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;700;800&family=Poppins:wght@600;700&display=swap">
-<link rel="stylesheet" href="style.css?v=40">
+<link rel="stylesheet" href="style.css?v=42">
 <script>{let l=new URLSearchParams(location.search).get("lang");try{l?localStorage.lang=l:l=localStorage.lang}catch{}if(l=="nl"){const d=document.documentElement;d.classList.add("tl");setTimeout(()=>d.classList.remove("tl"),3000)}window.LANG0=l}</script></head><body>
 <header><a class="logo" href="#about">Alexandru <br>Radu</a><span>/&nbsp; Student</span><nav aria-label="Main"><a href="#about">ABOUT ME</a><a href="#resume">RESUME</a><a href="#projects">PROJECTS</a><a href="#internship">INTERNSHIPS</a><a href="#industry">MEET THE INDUSTRY</a><a href="#blog">BLOG</a><a href="#contact">CONTACT</a></nav><button class="lang" type="button" lang="nl" aria-label="Bekijk deze site in het Nederlands"><b>EN</b><i>NL</i></button></header>
 <main>
@@ -322,5 +322,8 @@ const lang=to=>{try{localStorage.lang=to?'nl':'en'}catch{}if(window.NL||!to)retu
 B.onclick=()=>lang(!nl);if(window.LANG0=='nl')lang(true);
 document.getElementById('form').onsubmit=e=>{e.preventDefault();const v=i=>document.getElementById(i).value.trim();location.href='mailto:alexandruradu043@gmail.com?subject='+encodeURIComponent((nl?NL.SUBJECT:'Portfolio message from')+' '+v('first')+' '+v('last'))+'&body='+encodeURIComponent(v('message')+'\n\n'+v('first')+' '+v('last')+'\n'+v('email'));document.getElementById('note').textContent=nl?NL.NOTE:'Your email app should open with this message. Press send there. Nothing opened? Write to alexandruradu043@gmail.com.'};
 }</script><script>{const h=document.querySelector('header'),n=h.querySelector('nav'),f=()=>{const s=getComputedStyle(h);document.documentElement.style.setProperty('--hh',(s.position=='sticky'?h.offsetHeight+parseFloat(s.top):0)+'px')},m=()=>{const a=n.querySelector('[aria-current]');n.scrollLeft=a?a.offsetLeft-n.offsetLeft-(n.clientWidth-a.offsetWidth)/2:0};
-new ResizeObserver(()=>{f();m()}).observe(h);addEventListener('hashchange',m);addEventListener('resize',f);h.querySelector('.lang').addEventListener('click',()=>setTimeout(m,50));f();m()}</script>
+new ResizeObserver(()=>{f();m()}).observe(h);addEventListener('hashchange',m);addEventListener('resize',f);h.querySelector('.lang').addEventListener('click',()=>setTimeout(m,50));f();m()}
+{let y=scrollY;addEventListener('hashchange',()=>{y=0;document.querySelectorAll('.px.off').forEach(e=>e.classList.remove('off'))});
+addEventListener('scroll',()=>{const q=document.querySelector('.on .px'),n=Math.max(0,scrollY),d=n-y;if(!q){y=n;return}
+if(n<40||q.parentElement.getBoundingClientRect().bottom-q.offsetHeight<innerHeight)q.classList.remove('off');else if(Math.abs(d)<8)return;else q.classList.toggle('off',d>0);y=n},{passive:true})}</script>
 </body></html>
